@@ -1,0 +1,236 @@
+[
+    {
+        "id": 1,
+        "title": "AI Agents 2025",
+        "category": "Artificial Intelligence",
+        "content": "AI agents are autonomous software systems capable of reasoning, planning, memory management, and tool usage. In 2025, significant developments include OpenAI Operator, Google's Project Mariner, Microsoft's Copilot agents, and enterprise automation systems. AI agents are increasingly used for coding, customer support, research assistance, healthcare, finance, and education.",
+        "summary": "Modern AI agents can plan tasks, use external tools, browse the web, and remember previous interactions.",
+        "keywords": [
+            "AI",
+            "Agent",
+            "LLM",
+            "Automation",
+            "Planning",
+            "Memory",
+            "Reasoning"
+        ],
+        "timestamp": "2026-07-09T11:00:00",
+        "source": [
+            {
+                "name": "Tavily Web Search",
+                "url": "https://tavily.com"
+            },
+            {
+                "name": "Wikipedia - Intelligent Agent",
+                "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 2,
+        "title": "Quantum Computing Applications in Cryptography",
+        "category": "Quantum Computing",
+        "content": "Quantum computing introduces computational techniques that may break traditional encryption algorithms such as RSA using Shor's Algorithm. Governments and technology companies are investing in post-quantum cryptography to prepare for future quantum computers.",
+        "summary": "Quantum computers threaten classical encryption and encourage adoption of post-quantum cryptography.",
+        "keywords": [
+            "Quantum",
+            "RSA",
+            "Cryptography",
+            "Shor",
+            "Security"
+        ],
+        "timestamp": "2026-07-09T11:15:00",
+        "source": [
+            {
+                "name": "Tavily Web Search",
+                "url": "https://tavily.com"
+            },
+            {
+                "name": "Wikipedia - Quantum Computing",
+                "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 3,
+        "title": "Machine Learning",
+        "category": "Artificial Intelligence",
+        "content": "Machine Learning is a branch of AI where computers learn patterns from data without being explicitly programmed. Common learning methods include supervised learning, unsupervised learning, reinforcement learning, and self-supervised learning.",
+        "summary": "ML enables predictive analytics and intelligent decision making.",
+        "keywords": [
+            "Machine Learning",
+            "Data",
+            "Prediction",
+            "Classification",
+            "Regression"
+        ],
+        "timestamp": "2026-07-09T11:30:00",
+        "source": [
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Machine_learning"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 4,
+        "title": "Large Language Models",
+        "category": "Natural Language Processing",
+        "content": "Large Language Models (LLMs) are deep learning models trained on massive datasets to understand and generate human language. Popular models include GPT, Gemini, Claude, and Llama.",
+        "summary": "LLMs power chatbots, coding assistants, translation systems, and research tools.",
+        "keywords": [
+            "LLM",
+            "GPT",
+            "Gemini",
+            "Claude",
+            "Llama"
+        ],
+        "timestamp": "2026-07-09T11:45:00",
+        "source": [
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Large_language_model"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 5,
+        "title": "Cybersecurity Trends 2025",
+        "category": "Cyber Security",
+        "content": "Cybersecurity trends include Zero Trust Architecture, AI-powered threat detection, cloud security, ransomware protection, biometric authentication, and quantum-safe encryption.",
+        "summary": "Organizations increasingly rely on AI and Zero Trust to defend against modern attacks.",
+        "keywords": [
+            "Cybersecurity",
+            "Zero Trust",
+            "Cloud",
+            "Ransomware",
+            "AI Security"
+        ],
+        "timestamp": "2026-07-09T12:00:00",
+        "source": [
+            {
+                "name": "Tavily Search",
+                "url": "https://tavily.com"
+            },
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Computer_security"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 6,
+        "title": "Blockchain Technology",
+        "category": "Blockchain",
+        "content": "Blockchain is a distributed ledger technology used in cryptocurrencies, supply chain management, digital identity, healthcare, and decentralized finance.",
+        "summary": "Blockchain provides transparency, immutability, and decentralization.",
+        "keywords": [
+            "Blockchain",
+            "Bitcoin",
+            "Ethereum",
+            "Smart Contracts"
+        ],
+        "timestamp": "2026-07-09T12:15:00",
+        "source": [
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Blockchain"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 7,
+        "title": "Cloud Computing",
+        "category": "Cloud",
+        "content": "Cloud computing provides on-demand computing resources through the Internet. Major providers include AWS, Azure, and Google Cloud Platform.",
+        "summary": "Cloud platforms enable scalable applications and infrastructure.",
+        "keywords": [
+            "Cloud",
+            "AWS",
+            "Azure",
+            "Google Cloud"
+        ],
+        "timestamp": "2026-07-09T12:30:00",
+        "source": [
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 8,
+        "title": "Data Science",
+        "category": "Data Analytics",
+        "content": "Data Science combines statistics, programming, machine learning, and domain knowledge to extract insights from structured and unstructured data.",
+        "summary": "Data Science is used in healthcare, finance, education, retail, and manufacturing.",
+        "keywords": [
+            "Data Science",
+            "Python",
+            "Statistics",
+            "Visualization"
+        ],
+        "timestamp": "2026-07-09T12:45:00",
+        "source": [
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Data_science"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 9,
+        "title": "Internet of Things",
+        "category": "IoT",
+        "content": "IoT connects physical devices to the internet for data collection, automation, and remote monitoring. Smart homes, healthcare devices, and industrial automation rely on IoT.",
+        "summary": "IoT improves automation and real-time monitoring.",
+        "keywords": [
+            "IoT",
+            "Sensors",
+            "Automation",
+            "Smart Devices"
+        ],
+        "timestamp": "2026-07-09T13:00:00",
+        "source": [
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Internet_of_things"
+            }
+        ],
+        "author": "ResearchGPT"
+    },
+    {
+        "id": 10,
+        "title": "Generative AI",
+        "category": "Artificial Intelligence",
+        "content": "Generative AI creates text, images, audio, code, and videos using foundation models. Popular applications include ChatGPT, image generation, coding assistants, and content creation.",
+        "summary": "Generative AI is transforming software development, education, healthcare, and business productivity.",
+        "keywords": [
+            "Generative AI",
+            "GPT",
+            "Diffusion",
+            "Transformer",
+            "Foundation Models"
+        ],
+        "timestamp": "2026-07-09T13:15:00",
+        "source": [
+            {
+                "name": "Tavily Search",
+                "url": "https://tavily.com"
+            },
+            {
+                "name": "Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence"
+            }
+        ],
+        "author": "ResearchGPT"
+    }
+]
